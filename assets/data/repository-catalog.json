@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-01T00:12:17.533528+00:00",
+  "updated_at": "2026-12-08T00:39:07.454111+00:00",
   "owner": "qselmer",
   "scope": "all original repositories visible to PROFILE_REPO_TOKEN; forks excluded; private metadata redacted",
   "classification_precedence": [
@@ -12,17 +12,17 @@
     "unclassified"
   ],
   "totals": {
-    "repositories": 40,
+    "repositories": 41,
     "public_repositories": 26,
-    "private_repositories": 14,
-    "active_original_repositories": 39,
+    "private_repositories": 15,
+    "active_original_repositories": 40,
     "active_public_original_repositories": 25,
-    "active_private_original_repositories": 14,
+    "active_private_original_repositories": 15,
     "archived_original_repositories": 0,
     "profile_excluded_repositories": 1,
     "contracts_present": 5,
     "contracts_valid": 4,
-    "contract_issues": 36,
+    "contract_issues": 37,
     "other_or_legacy_active": 14,
     "manual_type_topics_active": 2
   },
@@ -1190,6 +1190,34 @@
       "contract_issues": [
         "repo_yml_missing"
       ],
+      "target_outputs": [],
+      "branding": {},
+      "relations": {}
+    },
+    {
+      "name": ".hub",
+      "full_name": "qselmer/.hub",
+      "html_url": "https://github.com/qselmer/.hub",
+      "description": "",
+      "language": "-",
+      "updated_at": "",
+      "archived": false,
+      "active": true,
+      "private": true,
+      "visibility": "private",
+      "fork": false,
+      "profile_include": true,
+      "repository_type": "type-infrastructure",
+      "repository_type_label": "Websites & infrastructure",
+      "classification_source": "override",
+      "status": "",
+      "stage": "",
+      "topics": [],
+      "contract_present": false,
+      "contract_valid": false,
+      "contract_schema_version": null,
+      "contract_issue_count": 1,
+      "contract_issues": [],
       "target_outputs": [],
       "branding": {},
       "relations": {}
