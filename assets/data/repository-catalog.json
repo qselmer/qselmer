@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-08T00:39:07.454111+00:00",
+  "updated_at": "2026-12-15T08:49:05.629262+00:00",
   "owner": "qselmer",
   "scope": "all original repositories visible to PROFILE_REPO_TOKEN; forks excluded; private metadata redacted",
   "classification_precedence": [
